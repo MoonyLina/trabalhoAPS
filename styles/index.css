@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: "Nunito";
+    color: rgb(56, 35, 22);
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    padding: 2rem 0rem 2rem 0rem;
+    background-color: rgb(255, 184, 205);
+}
+
+button{
+    width: ;
+}
