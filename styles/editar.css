@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Nunito";
+}
+
+body{
+    height: 100vh;
+}
+
+header{
+    background-color: rgb(255, 184, 205);
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+header h1 {
+    display: flex;
+    align-items: center;
+    color: rgb(56, 35, 22);
+}
+
+header img{
+    width: 4rem;
+}
+
+main{
+    display: flex;
+    background-color: bisque;
+    justify-content: center;
+    width: 50%;
+    margin: 2rem auto;
+    border-radius: 1rem;
+    height: 70vh;
+}
+
+main section{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1rem;
+    width: 100%;
+}
+
+main section div{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0.5rem;
+}
+
+main section div input{
+    margin: 0;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+}
+
+main section .ingredientes div{
+    margin: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+main section .botoes{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+}
+
+main section .botoes button{
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    border: none;
+    background-color: rgb(255, 184, 205);
+    color: rgb(56, 35, 22);
+    font-weight: bold;
+}
+
+main section .botoes button:hover{
+    background-color: rgb(255, 184, 205);
+    transition: 0.3s;
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    background-color: rgb(255, 184, 205);
+    width: 100%;
+    position: absolute;
+    bottom: 0rem;
+}
