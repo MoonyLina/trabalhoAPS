@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Nunito";
+}
+
+body{
+    height: 100vh;
+}
+
+header{
+    background-color: rgb(255, 184, 205);
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+header h1 {
+    display: flex;
+    align-items: center;
+    color: rgb(56, 35, 22);
+}
+
+header img{
+    width: 4rem;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background-color: bisque;
+    width: 50%;
+    margin: 2rem auto;
+    border-radius: 1rem;
+    height: 65vh;
+    padding: 2rem;
+}
+
+main .mes button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 5rem;
+    height: 3rem;
+    background-color: rgb(56, 35, 22);
+    border-radius: 0.5rem;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+main .mes h1{
+    color: rgb(56, 35, 22);
+}
+
+table, th, td{
+    border: 0.1rem solid rgb(56, 35, 22);
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    border: 0.1rem solid rgb(56, 35, 22);
+}
+
+main section{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 1rem;
+    width: 100%;
+}
+
+main .calendario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 2rem;
+    color: rgb(56, 35, 22);
+}
+
+main .calendario th{
+    background-color: rgb(255, 184, 205);
+    border-radius: 0.5rem;
+}
+
+main .calendario td{
+    background-color: rgb(56, 35, 22);
+    border-radius: 0.5rem;
+}
+
+main .calendario td a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    color: white;
+    text-decoration: none;
+}
+
+main .calendario td:hover{
+    background-color: rgb(255, 184, 205);
+    transform: scale(1.2);
+    transition: 0.5s;
+    a{
+        color: rgb(56, 35, 22);
+    }
+}
+
+
+main button{
+    background-color: rgb(56, 35, 22);
+    border-radius: 1rem;
+    padding: 1rem;
+    border-style: none;
+}
+
+main button a{
+    font-size: 1.5rem;
+    color: white;
+    text-decoration: none;
+}
+
+main button:hover{
+    background-color: rgb(255, 184, 205);
+    transition: 0.5s;
+    transform: scale(1.1);
+    a{
+        color: rgb(56, 35, 22);
+    }
+}
+
+footer{
+    background-color: rgb(255, 184, 205);
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+footer p {
+    color: rgb(56, 35, 22);
+    font-size: 1.5rem;
+}
+
+
