@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@200..1000&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    font-family:"Nunito";
+}
+
+body{
+    height:100vh;
+    background:#efefef;
+}
+
+header{
+    background-color:rgb(255,184,205);
+    display:flex;
+    justify-content:space-between;
+    padding:1rem;
+}
+
+header h1{
+    display:flex;
+    align-items:center;
+    color:rgb(56,35,22);
+}
+
+header img{
+    width:4rem;
+}
+
+main{
+    display:flex;
+    justify-content:center;
+}
+
+main section{
+    background-color:bisque;
+    width:50%;
+    margin:2rem auto;
+    border-radius:1rem;
+    padding:2rem;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    height:60vh;
+}
+
+main section div{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+h4{
+    color:rgb(56,35,22);
+    font-size:1.5rem;
+}
+
+input{
+    font-size:1.2rem;
+    padding:0.5rem;
+    border-radius:0.5rem;
+}
+
+.botoes{
+    flex-direction:row !important;
+    justify-content:center;
+}
+
+button{
+    background-color:rgb(255,184,205);
+    border:none;
+    border-radius:0.5rem;
+    padding:0.7rem 1.5rem;
+}
+
+button a{
+    color:rgb(56,35,22);
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    background-color:rgb(255,184,205);
+    display:flex;
+    justify-content:center;
+    padding:1rem;
+    position:absolute;
+    bottom:0;
+    left:0;
+    right:0;
+}
