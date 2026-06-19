@@ -119,3 +119,7 @@ main .estoque table tr th{
     justify-content: center;
     align-items: center;
 }
+
+.editar{
+    width: 3rem;
+}
