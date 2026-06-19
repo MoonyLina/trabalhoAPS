@@ -74,6 +74,22 @@ main section .ingredientes div{
     justify-content: center;
 }
 
+main section div.ingredientes div .quantidade{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    width: 50%;
+}
+
+main section .ingredientes div div select{
+    font-size: 1.5rem;
+    color: rgb(0, 0, 0);
+    background-color: transparent;
+    border: none;
+    width: 40%;
+}
+
 main section .botoes{
     display: flex;
     flex-direction: row;
