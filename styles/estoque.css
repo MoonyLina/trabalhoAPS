@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Nunito";
+}
+
+body{
+    height: 100vh;
+}
+
+header{
+    background-color: rgb(255, 184, 205);
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+header h1 {
+    display: flex;
+    align-items: center;
+    color: rgb(56, 35, 22);
+}
+
+header img{
+    width: 4rem;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main section{
+    display: flex;
+    background-color: bisque;
+    margin: 1rem;
+    justify-content: space-between;
+    padding: 1rem;
+    border-radius: 1rem;
+    border-style: solid;
+    width: 50%;
+}
+
+main section a img{
+    width: 3rem;
+}
+
+main section a img:hover{
+    transform: scale(1.2);
+    transition: 0.5s;
+}
+
+main section h4 {
+    display: flex;
+    align-items: center;
+    color: rgb(56, 35, 22);
+    font-size: 1.5rem;
+}
+
+main .barra-pesquisa{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    justify-content: space-between;
+    width: 75%;
+    background-color: rgb(255, 244, 234);
+}
+
+main .barra-pesquisa input{
+    font-size: 1.5rem;
+    color: rgb(98, 98, 98);
+    background-color: transparent;
+    border: none;
+    width: 100%;
+}
+
+main .barra-pesquisa img{
+    font-size: 1.5rem;
+    width: 2rem;
+}
+
+main .estoque table tr .editar img{
+    display: flex;
+    width: 3rem;
+    justify-content: center;
+}
+
+table, th, td{
+    border: 0.1rem solid rgb(56, 35, 22);
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    border: 0.1rem solid rgb(56, 35, 22);
+}
+
+main .estoque table tr .editar img:hover{
+    transform: scale(1.2);
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+main .estoque {
+    justify-content: center;
+    align-items: center;
+    width: auto;
+}
+
+main .estoque table tr td{
+    font-size: 2rem;
+    justify-content: center;
+    align-items: center;
+}
+
+main .estoque table tr th{
+    font-size: 2rem;
+    justify-content: center;
+    align-items: center;
+}
