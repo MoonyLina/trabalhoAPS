@@ -78,7 +78,7 @@ const doces = {
 };
 
 // ===============================
-// 7. FUNÇÃO PARA VERIFICAR ESTOQUE BAIXO
+// 5. FUNÇÃO PARA VERIFICAR ESTOQUE BAIXO
 // ===============================
 
 const salvar = document.querySelector(".salvar");
