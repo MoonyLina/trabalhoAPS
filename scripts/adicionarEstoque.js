@@ -12,7 +12,7 @@ img.alt = "Logo do Doces Magia";
 h1.textContent = "Estoque";
 
 //Alteração de elemento
-h1.textContent = "Estoque - Doce Magia";
+h1.textContent = "Adicionar Estoque - Doce Magia";
 
 //appendChild
 header.appendChild(h1);

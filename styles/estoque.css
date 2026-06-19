@@ -82,18 +82,43 @@ main .barra-pesquisa img{
     font-size: 1.5rem;
     width: 2rem;
 }
-
-main .estoque table tr .editar img{
+main .estoque {
     display: flex;
-    width: 3rem;
     justify-content: center;
+    margin-top: 2rem;
 }
 
-table, th, td{
+main .estoque table {
+    background-color: #ffe3bd;
     border: 0.1rem solid rgb(56, 35, 22);
+    border-radius: 0.6rem;
     padding: 0.5rem;
-    border-radius: 0.5rem;
+    border-spacing: 0.25rem;
+}
+
+main .estoque table th,
+main .estoque table td {
     border: 0.1rem solid rgb(56, 35, 22);
+    border-radius: 0.4rem;
+    padding: 0.6rem 0.8rem;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 1.5rem;
+}
+
+main .estoque table th {
+    font-weight: bold;
+}
+
+main .estoque table .editar img {
+    width: 3rem;
+    height: 3rem;
+    cursor: pointer;
+}
+main .estoque {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
 }
 
 main .estoque table tr .editar img:hover{
@@ -120,6 +145,40 @@ main .estoque table tr th{
     align-items: center;
 }
 
-.editar{
-    width: 3rem;
+main button{
+    background-color: rgb(56, 35, 22);
+    border-radius: 1rem;
+    padding: 1rem;
+    border-style: none;
+}
+
+main button a{
+    font-size: 1.5rem;
+    color: white;
+    text-decoration: none;
+}
+
+main button:hover{
+    background-color: rgb(255, 184, 205);
+    transition: 0.5s;
+    transform: scale(1.1);
+    a{
+        color: rgb(56, 35, 22);
+    }
+}
+
+footer{
+    background-color: rgb(255, 184, 205);
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+footer p {
+    color: rgb(56, 35, 22);
+    font-size: 1.5rem;
 }
