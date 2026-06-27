@@ -12,13 +12,38 @@ header{
     justify-content: center;
     padding: 2rem 0rem 2rem 0rem;
     background-color: rgb(255, 184, 205);
-    margin-bottom: 4rem;
 }
 
+main{
+    height: 70vh;
+}
+
+main .main {
+    margin-top: 4rem;
+}
 img{
     width: 10rem;
     padding: 1rem
 }
+
+.voltar {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 1rem;
+}
+
+.botao-voltar {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.botao-voltar img {
+    width: 3rem;
+    padding: 0;
+}
+
 
 button{
     border-radius: 10%;

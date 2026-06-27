@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,25 +11,34 @@
         <h1>Editar Doce / Adicionar Doce</h1>
         <img src="../images/strawberry-cake.png" alt="Logo Doces Magia">
     </header>
+
+    <div class="voltar">
+        <button onclick="history.back()" class="botao-voltar">
+            <img src="../images/back-button.png" alt="Voltar">
+        </button>
+    </div>
+
     <main>
-        
         <section>
             <div>
                 <h4>Nome do Doce:</h4>
                 <input type="text" placeholder="Digite o nome do doce">
             </div>
+
             <div>
                 <h4>Categoria:</h4>
                 <input type="text" placeholder="Digite a categoria do doce">
             </div>
+
             <div>
                 <h4>Tempo de preparo:</h4>
                 <input type="text" placeholder="Digite o tempo de preparo do doce">
             </div>
+
             <div class="ingredientes">
                 <h4>Ingredientes:</h4>
                 <div>
-                    <input class = "quantidade" type="number" placeholder="Qtd">
+                    <input class="quantidade" type="number" placeholder="Qtd">
                     <div>
                         <select>
                             <option>Kg</option>
@@ -47,12 +56,14 @@
                 <button>
                     <a>+ Adicionar Ingrediente</a>
                 </button>
+
                 <button>
                     <a href="./doces.html">Salvar</a>
                 </button>
             </div>
         </section>
     </main>
+
     <footer>
         <p>&copy; 2024 Doces Magia. Todos os direitos reservados.</p>
     </footer>

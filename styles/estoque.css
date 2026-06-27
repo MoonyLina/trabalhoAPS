@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
 
 *{
@@ -7,7 +8,9 @@
 }
 
 body{
-    height: 100vh;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 header{
@@ -31,6 +34,7 @@ main{
     display: flex;
     flex-direction: column;
     align-items: center;
+    flex: 1;
 }
 
 main section{
@@ -82,10 +86,13 @@ main .barra-pesquisa img{
     font-size: 1.5rem;
     width: 2rem;
 }
+
 main .estoque {
     display: flex;
     justify-content: center;
+    align-items: center;
     margin-top: 2rem;
+    width: auto;
 }
 
 main .estoque table {
@@ -103,7 +110,7 @@ main .estoque table td {
     padding: 0.6rem 0.8rem;
     text-align: center;
     vertical-align: middle;
-    font-size: 1.5rem;
+    font-size: 2rem;
 }
 
 main .estoque table th {
@@ -115,11 +122,6 @@ main .estoque table .editar img {
     height: 3rem;
     cursor: pointer;
 }
-main .estoque {
-    display: flex;
-    justify-content: center;
-    margin-top: 2rem;
-}
 
 main .estoque table tr .editar img:hover{
     transform: scale(1.2);
@@ -127,29 +129,12 @@ main .estoque table tr .editar img:hover{
     cursor: pointer;
 }
 
-main .estoque {
-    justify-content: center;
-    align-items: center;
-    width: auto;
-}
-
-main .estoque table tr td{
-    font-size: 2rem;
-    justify-content: center;
-    align-items: center;
-}
-
-main .estoque table tr th{
-    font-size: 2rem;
-    justify-content: center;
-    align-items: center;
-}
-
 main button{
     background-color: rgb(56, 35, 22);
     border-radius: 1rem;
     padding: 1rem;
     border-style: none;
+    margin-bottom: 2rem;
 }
 
 main button a{
@@ -162,9 +147,10 @@ main button:hover{
     background-color: rgb(255, 184, 205);
     transition: 0.5s;
     transform: scale(1.1);
-    a{
-        color: rgb(56, 35, 22);
-    }
+}
+
+main button:hover a{
+    color: rgb(56, 35, 22);
 }
 
 footer{
@@ -172,10 +158,8 @@ footer{
     display: flex;
     justify-content: center;
     padding: 1rem;
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
+    margin-top: 2rem;
+    position: static;
 }
 
 footer p {
@@ -186,3 +170,27 @@ footer p {
 .editar{
     width: 3rem;
 }
+
+.voltar {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 1rem;
+    background-color: transparent;
+    border-style: none;
+    box-sizing: border-box;
+}
+
+.botao-voltar {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin-bottom: 0;
+}
+
+.botao-voltar img {
+    width: 3rem;
+    padding: 0;
+}
+

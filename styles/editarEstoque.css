@@ -123,10 +123,33 @@ footer{
     display: flex;
     justify-content: center;
     padding: 1rem;
-    margin-top: 1rem;
+    margin-top: 2rem;
+    position: static;
 }
 
-footer p{
+footer p {
     color: rgb(56, 35, 22);
     font-size: 1.5rem;
+}
+
+.voltar{
+    display: flex;
+    justify-content: flex-start;
+    align-self: flex-start;
+    width: auto;
+    background-color: transparent;
+    margin-bottom: 0.5rem;
+    margin-left: 0;
+}
+
+.botao-voltar{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.botao-voltar img{
+    width: 3rem;
+    padding: 0;
 }

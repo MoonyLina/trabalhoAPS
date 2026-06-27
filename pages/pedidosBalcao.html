@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,76 +11,80 @@
         <h1>Pedidos no Balcão - Doces Magia</h1>
         <img src="../images/strawberry-cake.png" alt="Logo Doces Magia">
     </header>
+
     <main>
-        <section class="mes">
-            <button>
-                &lt;
-            </button>
-            <h1>JUNHO</h1>
-            <button>
-                &gt;
+        <section class="voltar">
+            <button onclick="history.back()" class="botao-voltar">
+                <img src="../images/back-button.png" alt="Voltar">
             </button>
         </section>
-        <section class="calendario">
+
+        <section class="barra-pesquisa">
+            <input type="text" placeholder="Pesquisar pedido...">
+            <img src="../images/search.png" alt="Ícone de Pesquisa">
+        </section>
+
+        <section class="pedidos">
             <table>
                 <tr>
-                    <th>Dom</th>
-                    <th>Seg</th>
-                    <th>Ter</th>
-                    <th>Qua</th>
-                    <th>Qui</th>
-                    <th>Sex</th>
-                    <th>Sáb</th>
+                    <th>Nº</th>
+                    <th>DATA</th>
+                    <th>CLIENTE</th>
+                    <th>ITENS</th>
+                    <th>VALOR</th>
+                    <th>PAGAMENTO</th>
+                    <th>EDITAR</th>
                 </tr>
+
                 <tr>
-                    <td><a href="./vizualizarVendas.html">31</a></td>
-                    <td><a href="./vizualizarVendas.html">1</a></td>
-                    <td><a href="./vizualizarVendas.html">2</a></td>
-                    <td><a href="./vizualizarVendas.html">3</a></td>
-                    <td><a href="./vizualizarVendas.html">4</a></td>
-                    <td><a href="./vizualizarVendas.html">5</a></td>
-                    <td><a href="./vizualizarVendas.html">6</a></td>
+                    <td>#01</td>
+                    <td>17/06</td>
+                    <td>Balcão</td>
+                    <td>Brigadeiro, Beijinho</td>
+                    <td>R$ 30,00</td>
+                    <td>PIX</td>
+                    <td>
+                        <a href="./adicionarVendas.html">
+                            <img class="editar" src="../images/edit.png" alt="Editar pedido">
+                        </a>
+                    </td>
                 </tr>
+
                 <tr>
-                    <td><a href="./vizualizarVendas.html">7</a></td>
-                    <td><a href="./vizualizarVendas.html">8</a></td>
-                    <td><a href="./vizualizarVendas.html">9</a></td>
-                    <td><a href="./vizualizarVendas.html">10</a></td>
-                    <td><a href="./vizualizarVendas.html">11</a></td>
-                    <td><a href="./vizualizarVendas.html">12</a></td>
-                    <td><a href="./vizualizarVendas.html">13</a></td>
+                    <td>#02</td>
+                    <td>17/06</td>
+                    <td>Balcão</td>
+                    <td>Quindim x2</td>
+                    <td>R$ 12,00</td>
+                    <td>Dinheiro</td>
+                    <td>
+                        <a href="./adicionarVendas.html">
+                            <img class="editar" src="../images/edit.png" alt="Editar pedido">
+                        </a>
+                    </td>
                 </tr>
+
                 <tr>
-                    <td><a href="./vizualizarVendas.html">14</a></td>
-                    <td><a href="./vizualizarVendas.html">15</a></td>
-                    <td><a href="./vizualizarVendas.html">16</a></td>
-                    <td><a href="./vizualizarVendas.html">17</a></td>
-                    <td><a href="./vizualizarVendas.html">18</a></td>
-                    <td><a href="./vizualizarVendas.html">19</a></td>
-                    <td><a href="./vizualizarVendas.html">20</a></td>
-                </tr>
-                <tr>
-                    <td><a href="./vizualizarVendas.html">21</a></td>
-                    <td><a href="./vizualizarVendas.html">22</a></td>
-                    <td><a href="./vizualizarVendas.html">23</a></td>
-                    <td><a href="./vizualizarVendas.html">24</a></td>
-                    <td><a href="./vizualizarVendas.html">25</a></td>
-                    <td><a href="./vizualizarVendas.html">26</a></td>
-                    <td><a href="./vizualizarVendas.html">27</a></td>
-                </tr>
-                <tr>
-                    <td><a href="./vizualizarVendas.html">28</a></td>
-                    <td><a href="./vizualizarVendas.html">29</a></td>
-                    <td><a href="./vizualizarVendas.html">30</a></td>
-                    <td><a href="./vizualizarVendas.html">1</a></td>
-                    <td><a href="./vizualizarVendas.html">2</a></td>
-                    <td><a href="./vizualizarVendas.html">3</a></td>
-                    <td><a href="./vizualizarVendas.html">4</a></td>
+                    <td>#03</td>
+                    <td>18/06</td>
+                    <td>Balcão</td>
+                    <td>Cajuzinho x3</td>
+                    <td>R$ 10,00</td>
+                    <td>Cartão</td>
+                    <td>
+                        <a href="./adicionarVendas.html">
+                            <img class="editar" src="../images/edit.png" alt="Editar pedido">
+                        </a>
+                    </td>
                 </tr>
             </table>
         </section>
-        <button><a href="./adicionarVendas.html">+ Adicionar Pedido</a></button>
+
+        <button class="adicionar">
+            <a href="./adicionarVendas.html">+ Adicionar Pedido</a>
+        </button>
     </main>
+
     <footer>
         <p>&copy; 2024 Doces Magia. Todos os direitos reservados.</p>
     </footer>

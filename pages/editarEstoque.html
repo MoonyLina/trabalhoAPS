@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,12 +11,20 @@
         <h1>Adicionar Estoque - Doces Magia</h1>
         <img src="../images/strawberry-cake.png" alt="Logo Doces Magia">
     </header>
+
     <main>
+        <div class="voltar">
+            <button onclick="history.back()" class="botao-voltar">
+                <img src="../images/back-button.png" alt="Voltar">
+            </button>
+        </div>
+
         <section>
             <div>
                 <h4>Ingrediente:</h4>
                 <input type="text" placeholder="Digite o ingrediente">
             </div>
+
             <div class="itens">
                 <h4>QTD:</h4>
                 <div>
@@ -30,19 +38,23 @@
                     </select>
                 </div>
             </div>
+
             <div>
                 <h4>Ponto Mínimo</h4>
                 <input type="number" placeholder="Digite o ponto mínimo">
             </div>
+
             <div>
                 <h4>Fornecedor:</h4>
                 <input type="text" placeholder="Digite o fornecedor">
             </div>
         </section>
+
         <button class="salvar">
             <a href="./estoque.html">Salvar</a>
         </button>
     </main>
+
     <footer>
         <p>&copy; 2024 Doces Magia. Todos os direitos reservados.</p>
     </footer>

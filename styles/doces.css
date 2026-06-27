@@ -105,15 +105,37 @@ button a:hover{
     color: rgb(56, 35, 22);
     text-decoration: underline;
 }
+
 footer{
     background-color: rgb(255, 184, 205);
     display: flex;
     justify-content: center;
     padding: 1rem;
-    margin-top: 1rem;
+    margin-top: 2rem;
+    position: static;
 }
 
-footer p{
+footer p {
     color: rgb(56, 35, 22);
     font-size: 1.5rem;
+}
+
+.voltar {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 1rem;
+    background-color: transparent;
+    border-style: none;
+}
+
+.botao-voltar {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.botao-voltar img {
+    width: 3rem;
+    padding: 0;
 }

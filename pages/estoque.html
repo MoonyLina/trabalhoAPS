@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,13 +9,21 @@
 <body>
     <header>
         <h1>Estoque - Vendas Doce Magia</h1>
-         <img src="../images/strawberry-cake.png" alt="Logo Doces Magia">
+        <img src="../images/strawberry-cake.png" alt="Logo Doces Magia">
     </header>
+
     <main>
+        <section class="voltar">
+            <button onclick="history.back()" class="botao-voltar">
+                <img src="../images/back-button.png" alt="Voltar">
+            </button>
+        </section>
+
         <section class="barra-pesquisa">
             <input type="text" placeholder="Pesquisar nome...">
             <img src="../images/search.png" alt="Ícone de Pesquisa">
         </section>
+
         <section class="estoque">
             <table>
                 <tr>
@@ -26,38 +34,56 @@
                     <th>FORN.</th>
                     <th>Editar</th>
                 </tr>
+
                 <tr>
                     <td>Açúcar</td>
                     <td>100 kg</td>
                     <td>10 kg</td>
                     <td>Médio</td>
                     <td>União</td>
-                    <td class="editar"><a href="./editarEstoque.html"><img src="../images/edit.png" alt=""></td>
+                    <td class="editar">
+                        <a href="./editarEstoque.html">
+                            <img src="../images/edit.png" alt="">
+                        </a>
+                    </td>
                 </tr>
+
                 <tr>
                     <td>Leite</td>
                     <td>50 L</td>
                     <td>10 L</td>
                     <td>Bom</td>
                     <td>Mococa</td>
-                    <td class="editar"><a href="./editarEstoque.html"><img src="../images/edit.png" alt=""></td>
+                    <td class="editar">
+                        <a href="./editarEstoque.html">
+                            <img src="../images/edit.png" alt="">
+                        </a>
+                    </td>
                 </tr>
+
                 <tr>
                     <td>Cacau</td>
                     <td>10 kg</td>
                     <td>5 kg</td>
                     <td>Baixo</td>
                     <td>Nestlé</td>
-                    <td class="editar"><a href="./editarEstoque.html"><img src="../images/edit.png" alt=""></a></td>
+                    <td class="editar">
+                        <a href="./editarEstoque.html">
+                            <img src="../images/edit.png" alt="">
+                        </a>
+                    </td>
                 </tr>
             </table>
         </section>
+
         <button>
             <a href="./editarEstoque.html">+ Adicionar</a>
         </button>
     </main>
+
     <footer>
         <p>&copy; 2024 Doces Magia. Todos os direitos reservados.</p>
     </footer>
 </body>
 </html>
+

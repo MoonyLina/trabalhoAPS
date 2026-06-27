@@ -36,8 +36,9 @@ main{
     width: 50%;
     margin: 2rem auto;
     border-radius: 1rem;
-    height: 65vh;
+    height: 70vh;
     padding: 2rem;
+    
 }
 
 main .dia button{
@@ -102,13 +103,33 @@ footer{
     display: flex;
     justify-content: center;
     padding: 1rem;
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
+    margin-top: 2rem;
+    position: static;
 }
 
 footer p {
     color: rgb(56, 35, 22);
     font-size: 1.5rem;
+}
+
+.voltar {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 1rem;
+    background-color: transparent;
+    border-style: none;
+    box-sizing: border-box;
+}
+
+.botao-voltar {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.botao-voltar img {
+    width: 3rem;
+    padding: 0;
 }

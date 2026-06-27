@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,9 +9,16 @@
 <body>
     <header>
         <h1>Vizualização Diária - Vendas Doce Magia</h1>
-         <img src="../images/strawberry-cake.png" alt="Logo Doces Magia">
+        <img src="../images/strawberry-cake.png" alt="Logo Doces Magia">
     </header>
+
     <main>
+        <section class="voltar">
+            <button onclick="history.back()" class="botao-voltar">
+                <img src="../images/back-button.png" alt="Voltar">
+            </button>
+        </section>
+
         <section class="dia">
             <button>
                 &lt;
@@ -21,6 +28,7 @@
                 &gt;
             </button>
         </section>
+
         <section class="vendas">
             <table>
                 <tr>
@@ -51,6 +59,7 @@
             </table>
         </section>
     </main>
+
     <footer>
         <p>&copy; 2024 Doces Magia. Todos os direitos reservados.</p>
     </footer>
